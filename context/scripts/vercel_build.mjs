@@ -16,7 +16,6 @@ const entries = [
   'robots.txt',
   'sitemap.xml',
   'vercel.json',
-  'assets',
   'services',
   'areas'
 ];
